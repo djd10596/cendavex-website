@@ -45,3 +45,13 @@ body .shell .brand-bar .brand-lockup img,body .shell:has(.cinema-hero) .brand-ba
 .verify-links{max-width:860px;line-height:1.7;padding-left:1.2em}
 .form-frame{max-width:860px;margin:20px 0;border:1px solid #29405b;border-radius:8px;overflow:hidden;background:#fff}
 .form-frame iframe{display:block;width:100%;height:2400px;border:0}
+
+.book-feature .book-card{display:grid;grid-template-columns:180px 1fr;gap:40px;align-items:center;max-width:860px;padding:32px;border:1px solid #29405b;border-radius:8px;background:radial-gradient(ellipse at 0% 0%,#0d3a6255,transparent 60%),#050d19;box-shadow:0 0 40px #4289ef1f}
+.book-mock{position:relative;display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:2/3;padding:18px 16px;border:1px solid #82baff;border-radius:3px 8px 8px 3px;background:linear-gradient(160deg,#0f2a48,#071321 70%);box-shadow:inset 6px 0 0 #f28c28,0 14px 40px #0009,0 0 28px #5b9ff740;transition:transform var(--cx-fast,.2s) ease}
+.book-card:hover .book-mock{transform:translateY(-4px) rotate(-1deg)}
+.book-mock-kicker{font:10px monospace;letter-spacing:.2em;text-transform:uppercase;color:#a9d3f5}
+.book-mock-title{font-size:22px;line-height:1.15;font-weight:600;color:#f2f7ff}
+.book-mock-rule{height:2px;width:60%;background:linear-gradient(90deg,#f28c28,transparent)}
+.book-copy h2{margin-top:0}
+.book-format{font:12px monospace;letter-spacing:.12em;text-transform:uppercase;color:#a9d3f5;margin:0 0 20px}
+@media(max-width:760px){.book-feature .book-card{grid-template-columns:1fr;gap:24px;padding:22px}.book-mock{max-width:160px}}
