@@ -12,7 +12,8 @@
     // Music follows the film: it starts only on Play (a user action), is seeked to the film position when it drifts, fades out over the last three seconds, and stops with the film.
     var syncAudio = function () {
       if (!audio) return; var d = audio.duration;
-      if (isFinite(d) && Math.abs(audio.currentTime - t) > 0.6) { try { audio.currentTime = Math.min(t, d); } catch (e) { /* not seekable yet */ } }
+      var want = (isFinite(d) && d > 0) ? t % d : t;          // the film is longer than the track: the track repeats
+      if (isFinite(d) && Math.abs(audio.currentTime - want) > 0.6) { try { audio.currentTime = want; } catch (e) { /* not seekable yet */ } }
       audio.volume = Math.max(0, Math.min(1, (total - t) / 3));
     };
     var audioPlay = function () { if (audio && music) { var p = audio.play(); if (p && p.catch) p.catch(function () { /* the browser refused: the film still plays, silently */ }); } };
