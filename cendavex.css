@@ -111,4 +111,4 @@ main .book-cover{display:block;width:100%;max-width:220px;height:auto;margin:0 0
 .fx-emerald-14{left:86.562%;top:45.385%;width:6.875%;height:16.923%}
 .fx-emerald-15{left:90.0%;top:68.462%;width:0.0%;height:0.0%}
 
-main .cx-sample{margin:0 0 40px}main .cx-sample img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #2a4a7a66;box-shadow:0 14px 40px #00000066}main .cx-sample figcaption{margin-top:12px;color:#b9c7dc;font-size:.98rem;line-height:1.55;max-width:70ch}
+main .cx-sample{margin:0 0 40px;max-width:100%;overflow:hidden}main .cx-sample .cx-zoom{display:block;cursor:zoom-in}main .cx-sample img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #2a4a7a66;box-shadow:0 14px 40px #00000066}main .cx-sample figcaption{margin-top:12px;color:#b9c7dc;font-size:.98rem;line-height:1.55;max-width:70ch}
