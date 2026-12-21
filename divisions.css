@@ -52,3 +52,4 @@ body>.brand-bar{width:min(1296px,90%);margin-inline:auto}
 
 /* Site 520: Emerald pricing */
 .price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin:18px 0}.price-card{background:#0f1a2c;border:1px solid #2b4266;border-radius:16px;padding:24px 26px}.price-card.feature{border-color:#3fbf8a;box-shadow:0 0 0 1px #3fbf8a33}.price-card h3{margin:0 0 8px}.price-card .price{font-size:42px;font-weight:800;margin:4px 0 6px;color:#fff}.price-card .price span{font-size:16px;font-weight:600;color:#9fb3cf}.price-card .for{color:#b5c6db;margin:0 0 12px}.price-card ul{margin:0;padding-left:20px;line-height:1.6}.price-card .offer{margin:14px 0 0;color:#3fbf8a;font-weight:700}a.price-cta,a.price-cta:visited{display:inline-block;background:#3fbf8a;color:#0b1220!important;text-decoration:none!important;font-weight:800;padding:12px 22px;border-radius:10px;text-decoration:none}
+.price-card .buy{margin:18px 0 0}
